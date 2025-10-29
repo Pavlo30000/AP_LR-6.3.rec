@@ -1,0 +1,4 @@
+﻿  UnitTest.cpp
+C:\Projects\Polytechnic\Laboratory\AP\AP_LR-6.3.rec\AP_LR-6.3.rec\AP_LR-6.3.rec.cpp(23,1): warning C4715: 'sum': not all control paths return a value
+     Creating library C:\Projects\Polytechnic\Laboratory\AP\AP_LR-6.3.rec\x64\Debug\UnitTest.lib and object C:\Projects\Polytechnic\Laboratory\AP\AP_LR-6.3.rec\x64\Debug\UnitTest.exp
+  UnitTest.vcxproj -> C:\Projects\Polytechnic\Laboratory\AP\AP_LR-6.3.rec\x64\Debug\UnitTest.dll
